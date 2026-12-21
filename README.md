@@ -2,6 +2,12 @@
 
 Drone delivery web app with live order tracking.
 
+**[Open the live demo](https://ghostland-dev.github.io/drone-delivery/)**
+
+![Screenshot of Drone Delivery](docs/screenshot.png)
+
+The interface is in French. The demo is a static export: sign-in, payments and other server features are off, and the names and figures on its pages are sample data.
+
 ## Features
 
 - Real-time order tracking
@@ -9,7 +15,7 @@ Drone delivery web app with live order tracking.
 - Rewards, referrals and reviews
 - Business and support sections
 
-## Tech Stack
+## Tech stack
 
 - Next.js
 - React
@@ -17,7 +23,7 @@ Drone delivery web app with live order tracking.
 - Tailwind CSS
 - shadcn/ui (Radix UI)
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/drone-delivery.git
@@ -31,15 +37,10 @@ Other scripts:
 - `npm run build`: next build
 - `npm run lint`: next lint
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fdrone-delivery)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
